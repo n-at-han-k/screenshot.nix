@@ -21,6 +21,7 @@
             pkgs.util-linux
             pkgs.xorg-server
             pkgs.imagemagick
+            pkgs.xdotool
           ];
           text = builtins.readFile ./screenshot.sh;
         };
